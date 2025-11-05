@@ -1,0 +1,142 @@
+/* -----------------------------
+   PRODUCT GRID & CARDS
+-----------------------------*/
+.products-section {
+  text-align: center;
+}
+
+.products-intro {
+  opacity: .7;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.product-card {
+  background: rgba(255,255,255,0.05);
+  border-radius: 14px;
+  padding: 18px;
+  backdrop-filter: blur(12px);
+  transition: .25s;
+  cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.08);
+}
+
+.product-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  font-size: .9rem;
+  opacity: .8;
+  margin-bottom: 6px;
+}
+
+.legal-notice {
+  font-size: .75rem;
+  opacity: .6;
+  margin-top: 18px;
+  line-height: 1.4;
+}
+
+
+
+/* -----------------------------
+   PRODUCT MODAL DISPLAY
+-----------------------------*/
+#product-modal {
+  opacity: 0;
+  pointer-events: none;
+  transition: .3s;
+}
+
+#product-modal.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#product-details h2 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+#product-details p {
+  opacity: .8;
+  font-size: .95rem;
+  margin-bottom: 6px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.btn-outline {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--accent);
+  text-decoration: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+
+
+/* -----------------------------
+   FLOATING BOTTOM NAVIGATION
+-----------------------------*/
+.bottom-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(18px);
+  padding: 8px 14px;
+  border-radius: 18px;
+  display: flex;
+  gap: 18px;
+  z-index: 999;
+  border: 1px solid rgba(255,255,255,0.07);
+}
+
+.bn-item {
+  background: none;
+  border: none;
+  color: #fff;
+  text-align: center;
+  font-size: .75rem;
+  opacity: .8;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 70px;
+  padding: 6px 0;
+  transition: .25s;
+}
+
+.bn-item svg {
+  width: 22px;
+  height: 22px;
+  margin-bottom: 3px;
+  fill: currentColor;
+}
+
+.bn-item:hover,
+.bn-item.active {
+  opacity: 1;
+  color: var(--accent);
+}
